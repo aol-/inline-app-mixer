@@ -1,0 +1,11 @@
+{
+  "name": "Inline App Volume Mixer",
+  "description": "Always-visible per-application volume sliders directly inside the GNOME Quick Settings panel (GNOME 50/51+, Mutter ClutterKeyController-safe).",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/aol-/inline-app-mixer",
+  "uuid": "inline-app-mixer@yuup.com",
+  "version": 1
+}
