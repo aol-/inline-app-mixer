@@ -1,11 +1,14 @@
 {
   "name": "Inline App Volume Mixer",
-  "description": "Always-visible per-application volume sliders directly inside the GNOME Quick Settings panel (GNOME 50/51+, Mutter ClutterKeyController-safe).",
+  "description": "Always-visible per-application volume sliders with per-stream mute button, middle-click mute toggle, and live percentage readout inside GNOME Quick Settings (GNOME 47-51+, Mutter ClutterKeyController-safe).",
   "shell-version": [
+    "47",
+    "48",
+    "49",
     "50",
     "51"
   ],
   "url": "https://github.com/aol-/inline-app-mixer",
   "uuid": "inline-app-mixer@yuup.com",
-  "version": 1
+  "version": 2
 }
